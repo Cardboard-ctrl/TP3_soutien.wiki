@@ -6,11 +6,11 @@ Cette procédure explique comment le personnel technique du Collège BIPBIP doit
 
 ## Portée
 
-Destiné exclusivement aux techniciens du support informatique intervenant sur les 140 postes du campus.
+Destiné exclusivement aux techniciens du support informatique.
 
 ## Étapes
 
-### 1. Installation et configuration initiale (serveur du collège)
+### 1. Installation et configuration initiale
 
 - Installez le client RustDesk personnalisé fourni par l'administration informatique sur votre poste de travail.
 - Vérifiez dans **Paramètres > Réseau** que l'adresse du serveur ID/Relais interne du collège et la clé publique sont bien configurées.
@@ -34,5 +34,4 @@ Une fois la session ouverte, utilisez la barre d'outils supérieure pour accéde
 ## Conseils d'utilisation
 
 - **Courtoisie :** Prévenez toujours l'utilisateur via le chat avant de déplacer sa souris ou d'ouvrir un menu.
-- **Performance :** Sur le réseau local (LAN) du collège, privilégiez la connexion IP directe pour bénéficier d'une latence minimale (< 2 secondes) et d'une fluidité de 60 FPS.
 - **Clôture :** Fermez proprement l'onglet de session une fois le problème résolu afin de révoquer immédiatement votre accès au poste.
