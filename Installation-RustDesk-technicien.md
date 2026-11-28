@@ -13,7 +13,6 @@ Destiné exclusivement aux techniciens du support informatique.
 ### 1. Installation et configuration initiale
 
 - Installez le client RustDesk personnalisé fourni par l'administration informatique sur votre poste de travail.
-- Vérifiez dans **Paramètres > Réseau** que l'adresse du serveur ID/Relais interne du collège et la clé publique sont bien configurées.
 - Connectez-vous avec vos identifiants institutionnels (SSO/LDAP) pour accéder au carnet d'adresses centralisé.
 
 ### 2. Connexion au poste du client
